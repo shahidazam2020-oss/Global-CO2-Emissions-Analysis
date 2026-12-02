@@ -86,7 +86,7 @@ The project applies data manipulation and visualization libraries, including **P
 
 ## 🎯 Project Objectives
 
-The main objectives of this project are:
+**The main objectives of this project are:**
 
 - 🌍 Analyze global CO₂ emissions across different years.
 - 📊 Compare cumulative emissions across geographic regions.
