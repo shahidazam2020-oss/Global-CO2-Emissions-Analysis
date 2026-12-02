@@ -72,7 +72,7 @@ The **Global CO₂ Emissions Analysis** project explores carbon dioxide emission
 
 The project applies data manipulation and visualization libraries, including **Pandas, Matplotlib, and Seaborn**, to transform a country-level emissions dataset into meaningful visual representations.
 
-It focuses on identifying historical emission trends, comparing regional contributions, examining country-level emission patterns, and highlighting the countries with the highest cumulative emissions in the available dataset.
+**It focuses on identifying historical emission trends, comparing regional contributions, examining country-level emission patterns, and highlighting the countries with the highest cumulative emissions in the available dataset.**
 
 The analysis uses multiple visualization techniques, including line charts, bar charts, and heatmaps, to make environmental data easier to explore and interpret.
 
