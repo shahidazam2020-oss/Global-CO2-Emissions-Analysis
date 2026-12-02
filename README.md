@@ -243,7 +243,7 @@ The project applies data manipulation and visualization libraries, including **P
 
 ### 6. 🌐 Top Five CO₂ Emitting Countries in Each Region
 
-This analysis groups countries by region and identifies the five countries with the highest cumulative emissions within each group.
+**This analysis groups countries by region and identifies the five countries with the highest cumulative emissions within each group.**
 
 **Analytical Purpose:**
 - Compare countries within their respective regions.
