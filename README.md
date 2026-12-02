@@ -194,7 +194,7 @@ The project applies data manipulation and visualization libraries, including **P
 
 ## 🌎 Visualizations and Analysis
 
-The project includes six major visualization categories.
+**The project includes six major visualization categories.**
 
 ### 1. 📈 Total CO₂ Emissions by Year
 
