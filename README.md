@@ -140,7 +140,7 @@ The project applies data manipulation and visualization libraries, including **P
 
 ## ⚙️ Data Preparation and Processing
 
-Data preparation is an important part of this project because the original dataset contains annual emissions in separate columns.
+**Data preparation is an important part of this project because the original dataset contains annual emissions in separate columns.**
 
 The project uses Pandas to restructure the data into a format suitable for analysis.
 
