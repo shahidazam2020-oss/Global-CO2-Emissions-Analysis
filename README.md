@@ -348,7 +348,7 @@ co2_emission.ipynb
 
 ## 🔄 Future Improvements
 
-Potential improvements include:
+**Potential improvements include:**
 
 - [ ] Add an interactive dashboard using Plotly or Streamlit.
 - [ ] Include additional environmental indicators.
