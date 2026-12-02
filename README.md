@@ -125,7 +125,7 @@ The project applies data manipulation and visualization libraries, including **P
 
 ## 🛠️ Technologies and Tools
 
-The project uses the following technologies:
+**The project uses the following technologies:**
 
 | Technology | Purpose |
 |---|---|
