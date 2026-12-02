@@ -101,7 +101,7 @@ The project applies data manipulation and visualization libraries, including **P
 
 ## 📊 Dataset Information
 
-The project uses a country-level CO₂ emissions dataset containing information for approximately **215 countries and territories**.
+**The project uses a country-level CO₂ emissions dataset containing information for approximately** **215 countries and territories**.
 
 ### Dataset Features
 
