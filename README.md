@@ -80,7 +80,7 @@ The project applies data manipulation and visualization libraries, including **P
 
 **Understanding CO₂ emission patterns is important for environmental monitoring, climate research, and sustainable development.**
 
-By organizing and visualizing historical emissions data, this project demonstrates how data analysis can support a clearer understanding of global environmental trends.
+**By organizing and visualizing historical emissions data, this project demonstrates how data analysis can support a clearer understanding of global environmental trends.**
 
 ---
 
