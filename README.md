@@ -318,7 +318,7 @@ co2_emission.ipynb
 
 ## 🔍 Key Insights and Research Value
 
-This project demonstrates how Python-based exploratory data analysis can be applied to environmental datasets.
+**This project demonstrates how Python-based exploratory data analysis can be applied to environmental datasets.**
 
 Its analytical contributions include:
 
