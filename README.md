@@ -312,7 +312,7 @@ Open:
 co2_emission.ipynb
 ```
 
-Run the notebook cells to execute the analysis and generate the visualizations.
+**Run the notebook cells to execute the analysis and generate the visualizations.**
 
 ---
 
