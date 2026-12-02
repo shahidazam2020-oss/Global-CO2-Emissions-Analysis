@@ -254,7 +254,7 @@ The project applies data manipulation and visualization libraries, including **P
 
 ## 📂 Repository Structure
 
-The repository currently contains the following main files:
+**The repository currently contains the following main files:**
 
 ```text
 Global-CO2-Emissions-Analysis/
