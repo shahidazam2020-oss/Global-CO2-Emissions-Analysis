@@ -177,7 +177,7 @@ The project applies data manipulation and visualization libraries, including **P
 
 ## 📈 Exploratory Data Analysis
 
-The project performs several analytical operations to explore global CO₂ emission patterns.
+**The project performs several analytical operations to explore global CO₂ emission patterns.**
 
 ### Main Analytical Areas
 
