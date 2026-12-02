@@ -171,7 +171,7 @@ The project applies data manipulation and visualization libraries, including **P
 | Pakistan | Asia | 1991 | ... |
 | Pakistan | Asia | 1992 | ... |
 
-This transformation makes it easier to analyze emission values across countries and years.
+**This transformation makes it easier to analyze emission values across countries and years.**
 
 ---
 
