@@ -320,7 +320,7 @@ co2_emission.ipynb
 
 **This project demonstrates how Python-based exploratory data analysis can be applied to environmental datasets.**
 
-Its analytical contributions include:
+**Its analytical contributions include:**
 
 - Organizing country-level emissions data into a structured format.
 - Exploring historical CO₂ emission trends.
