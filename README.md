@@ -234,7 +234,7 @@ The project applies data manipulation and visualization libraries, including **P
 
 ### 5. 🏆 Top 20 Countries by CO₂ Emissions
 
-A horizontal bar chart identifies the 20 countries with the highest cumulative CO₂ emissions in the analyzed dataset.
+**A horizontal bar chart identifies the 20 countries with the highest cumulative CO₂ emissions in the analyzed dataset.**
 
 **Analytical Purpose:**
 - Rank countries by cumulative emissions.
