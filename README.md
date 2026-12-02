@@ -396,7 +396,7 @@ co2_emission.ipynb
 
 ## 🤝 Contributions
 
-Suggestions, improvements, and contributions are welcome.
+**Suggestions, improvements, and contributions are welcome.**
 
 If you would like to contribute:
 
