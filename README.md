@@ -78,7 +78,7 @@ The project applies data manipulation and visualization libraries, including **P
 
 ### 🌱 Why This Project Matters
 
-Understanding CO₂ emission patterns is important for environmental monitoring, climate research, and sustainable development.
+**Understanding CO₂ emission patterns is important for environmental monitoring, climate research, and sustainable development.**
 
 By organizing and visualizing historical emissions data, this project demonstrates how data analysis can support a clearer understanding of global environmental trends.
 
