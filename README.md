@@ -405,7 +405,7 @@ If you would like to contribute:
 3. Make your changes.
 4. Submit a pull request.
 
-You can also report issues or suggest improvements through the repository's Issues section.
+**You can also report issues or suggest improvements through the repository's Issues section.**
 
 ---
 
