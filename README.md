@@ -335,7 +335,7 @@ co2_emission.ipynb
 
 ## ⚠️ Limitations
 
-Some limitations should be considered when interpreting the project:
+**Some limitations should be considered when interpreting the project:**
 
 - The analysis depends on the coverage and quality of the available dataset.
 - Missing or invalid observations may affect certain comparisons.
