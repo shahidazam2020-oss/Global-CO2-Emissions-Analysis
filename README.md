@@ -117,7 +117,7 @@ The project applies data manipulation and visualization libraries, including **P
 
 **The original dataset is structured in a wide format, where individual years are represented as separate columns.**
 
-The analysis transforms this structure into a long-format dataset to make grouping, aggregation, and visualization easier.
+**The analysis transforms this structure into a long-format dataset to make grouping, aggregation, and visualization easier.**
 
 **Dataset File:** `CO2_emission.csv`
 
