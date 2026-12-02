@@ -225,7 +225,7 @@ The project applies data manipulation and visualization libraries, including **P
 
 ### 4. 🔥 CO₂ Emissions Heatmap
 
-A heatmap represents emission values across countries and years.
+**A heatmap represents emission values across countries and years.**
 
 **Analytical Purpose:**
 - Compare emission patterns across countries.
