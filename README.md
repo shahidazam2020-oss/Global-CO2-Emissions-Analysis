@@ -198,7 +198,7 @@ The project applies data manipulation and visualization libraries, including **P
 
 ### 1. 📈 Total CO₂ Emissions by Year
 
-A line chart is used to examine total CO₂ emissions across countries for each year.
+**A line chart is used to examine total CO₂ emissions across countries for each year.**
 
 **Analytical Purpose:**
 - Explore historical emission patterns.
