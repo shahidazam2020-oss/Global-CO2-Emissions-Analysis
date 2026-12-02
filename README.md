@@ -207,7 +207,7 @@ The project applies data manipulation and visualization libraries, including **P
 
 ### 2. 📊 Total CO₂ Emissions by Region
 
-A bar chart compares cumulative CO₂ emissions across geographic regions.
+**A bar chart compares cumulative CO₂ emissions across geographic regions.**
 
 **Analytical Purpose:**
 - Compare regional emission contributions.
