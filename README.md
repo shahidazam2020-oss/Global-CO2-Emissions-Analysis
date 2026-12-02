@@ -216,7 +216,7 @@ The project applies data manipulation and visualization libraries, including **P
 
 ### 3. 🌍 CO₂ Emission Growth by Region
 
-A multi-line chart examines emission trends across regions over time.
+**A multi-line chart examines emission trends across regions over time.**
 
 **Analytical Purpose:**
 - Compare regional emission trajectories.
