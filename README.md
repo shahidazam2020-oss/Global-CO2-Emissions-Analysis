@@ -74,7 +74,7 @@ The project applies data manipulation and visualization libraries, including **P
 
 **It focuses on identifying historical emission trends, comparing regional contributions, examining country-level emission patterns, and highlighting the countries with the highest cumulative emissions in the available dataset.**
 
-The analysis uses multiple visualization techniques, including line charts, bar charts, and heatmaps, to make environmental data easier to explore and interpret.
+**The analysis uses multiple visualization techniques, including line charts, bar charts, and heatmaps, to make environmental data easier to explore and interpret.**
 
 ### 🌱 Why This Project Matters
 
