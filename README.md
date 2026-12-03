@@ -413,7 +413,7 @@ If you would like to contribute:
 
 **No license is currently specified for this repository.**
 
-Please contact the repository owner before reusing, redistributing, or modifying the project.
+**Please contact the repository owner before reusing, redistributing, or modifying the project.**
 
 ---
 
