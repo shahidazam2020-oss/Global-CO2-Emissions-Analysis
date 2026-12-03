@@ -421,7 +421,7 @@ If you would like to contribute:
 
 ### ⭐ Support This Project
 
-If you find this project useful or informative:
+**If you find this project useful or informative:**
 
 **Give it a Star ⭐ | Fork the Repository 🍴 | Share Your Feedback 💬**
 
