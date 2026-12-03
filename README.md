@@ -411,7 +411,7 @@ If you would like to contribute:
 
 ## 📜 License
 
-No license is currently specified for this repository.
+**No license is currently specified for this repository.**
 
 Please contact the repository owner before reusing, redistributing, or modifying the project.
 
