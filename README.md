@@ -375,7 +375,7 @@ This project reflects my interest in applying programming and analytical techniq
 
 ### 🔬 Research Interests
 
-`Artificial Intelligence`  · `Machine Learning`  · `Deep Learning` · `Healthcare AI` · `Predictive Modeling` 
+`Artificial Intelligence`  · `Machine Learning`  · `Deep Learning` · `Healthcare AI` · `Predictive Modeling` · `Explainable AI`
 
 ---
 
