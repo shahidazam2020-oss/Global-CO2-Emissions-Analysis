@@ -375,6 +375,7 @@ This project reflects my interest in applying programming and analytical techniq
 
 ### 🔬 Research Interests
 
+`Artificial Intelligence`
 
 ---
 
