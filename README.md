@@ -369,9 +369,12 @@ co2_emission.ipynb
 
 **Computer Science | Artificial Intelligence | Python Development | Research**
 
-**I am a Computer Science professional with an academic background in Artificial Intelligence and an interest in machine learning, Python development, data-driven research, and practical computing projects.**
+I am a Computer Science professional with an academic background in Artificial Intelligence and an interest in machine learning, Python development, data-driven research, and practical computing projects.
 
-**This project reflects my interest in applying programming and analytical techniques to real-world environmental datasets.**
+This project reflects my interest in applying programming and analytical techniques to real-world environmental datasets.
+
+### 🔬 Research Interests
+
 
 ---
 
