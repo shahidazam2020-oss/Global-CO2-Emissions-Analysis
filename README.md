@@ -1,169 +1,226 @@
-<p align="center">
+<div align="center">
 
-<a href="https://github.com/shahidazam2020-oss/Global-CO2-Emissions-Analysis/stargazers">
-    <img src="https://img.shields.io/github/stars/shahidazam2020-oss/Global-CO2-Emissions-Analysis?style=social&cacheSeconds=60" alt="GitHub Stars">
-  </a>
-<a href="https://github.com/shahidazam2020-oss/Global-CO2-Emissions-Analysis/forks">
-    <img src="https://img.shields.io/github/forks/shahidazam2020-oss/Global-CO2-Emissions-Analysis?style=social&cacheSeconds=60" alt="GitHub Forks">
-  </a>
-<a href="https://github.com/shahidazam2020-oss/Global-CO2-Emissions-Analysis/commits">
-    <img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/Global-CO2-Emissions-Analysis?display_timestamp=committer&style=flat-square" alt="Last Commit">
-  </a>
-  
-  </p>
-
-  ---
-  <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:064E3B,35:059669,70:10B981,100:34D399&text=GLOBAL%20CO2%20ANALYSIS&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Environmental%20Data%20Science%20%7C%20Python%20%7C%20Data%20Visualization&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
 
 # 🌍 Global CO₂ Emissions Analysis
 
-### Exploring Global Carbon Emission Trends Through Python-Based Data Analysis and Visualization
+### Exploring Global Carbon Emission Trends Through Python-Based Data Analysis & Visualization
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-Visualization-11557c?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Seaborn-Statistical%20Graphics-4c72b0?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Jupyter-Notebook-orange?style=for-the-badge&logo=jupyter&logoColor=white" />
+<a href="https://github.com/shahidazam2020-oss/Global-CO2-Emissions-Analysis">
+<img src="https://img.shields.io/badge/PROJECT-GITHUB-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://github.com/shahidazam2020-oss/Global-CO2-Emissions-Analysis/blob/master/co2_emission.ipynb">
+<img src="https://img.shields.io/badge/NOTEBOOK-JUPYTER-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+</a>
+<a href="https://github.com/shahidazam2020-oss/Global-CO2-Emissions-Analysis/blob/master/CO2_emission.csv">
+<img src="https://img.shields.io/badge/DATASET-CSV-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+</a>
 </p>
 
 <p>
-  <a href="https://github.com/shahidazam2020-oss/Global-CO2-Emissions-Analysis">
-    <img src="https://img.shields.io/badge/View%20Repository-GitHub-black?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://github.com/shahidazam2020-oss/Global-CO2-Emissions-Analysis/stargazers">
-    <img src="https://img.shields.io/badge/⭐%20Star%20Project-Support-green?style=for-the-badge" />
-  </a>
-  <a href="https://github.com/shahidazam2020-oss/Global-CO2-Emissions-Analysis/fork">
-    <img src="https://img.shields.io/badge/Fork%20Project-Contribute-blue?style=for-the-badge" />
-  </a>
+<img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=flat-square"/>
+<img src="https://img.shields.io/badge/Seaborn-Statistical%20Plots-4C72B0?style=flat-square"/>
+<img src="https://img.shields.io/badge/Jupyter-Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Domain-Environmental%20Analytics-16A34A?style=flat-square"/>
 </p>
 
-**Understanding global carbon emissions through data-driven insights.**
+<p>
+<img src="https://img.shields.io/github/stars/shahidazam2020-oss/Global-CO2-Emissions-Analysis?style=for-the-badge&logo=github&label=STARS&color=yellow"/>
+<img src="https://img.shields.io/github/forks/shahidazam2020-oss/Global-CO2-Emissions-Analysis?style=for-the-badge&logo=github&label=FORKS&color=blue"/>
+<img src="https://img.shields.io/github/watchers/shahidazam2020-oss/Global-CO2-Emissions-Analysis?style=for-the-badge&label=WATCHERS&color=green"/>
+</p>
+
+<p>
+<img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/Global-CO2-Emissions-Analysis?style=flat-square&color=brightgreen&label=Last%20Commit"/>
+<img src="https://img.shields.io/github/repo-size/shahidazam2020-oss/Global-CO2-Emissions-Analysis?style=flat-square&color=blue&label=Repository%20Size"/>
+<img src="https://img.shields.io/github/languages/top/shahidazam2020-oss/Global-CO2-Emissions-Analysis?style=flat-square&color=orange&label=Primary%20Language"/>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=shahidazam2020-oss&repo=Global-CO2-Emissions-Analysis&style=for-the-badge&color=brightgreen&label=REPOSITORY+VISITORS"/>
+
+**Turning Environmental Data Into Meaningful Insights** 🌱
 
 </div>
 
 ---
 
-## 📌 Table of Contents
+# 📑 Table of Contents
 
-- [📖 Project Overview](#-project-overview)
-- [🎯 Project Objectives](#-project-objectives)
-- [📊 Dataset Information](#-dataset-information)
-- [🛠️ Technologies and Tools](#️-technologies-and-tools)
-- [⚙️ Data Preparation and Processing](#️-data-preparation-and-processing)
-- [📈 Exploratory Data Analysis](#-exploratory-data-analysis)
-- [🌎 Visualizations and Analysis](#-visualizations-and-analysis)
-- [📂 Repository Structure](#-repository-structure)
-- [🚀 Installation and Setup](#-installation-and-setup)
-- [▶️ How to Run](#️-how-to-run)
-- [🔍 Key Insights and Research Value](#-key-insights-and-research-value)
-- [⚠️ Limitations](#️-limitations)
-- [🔄 Future Improvements](#-future-improvements)
-- [👨‍💻 About the Developer](#-about-the-developer)
-- [🤝 Contributions](#-contributions)
-- [📜 License](#-license)
+<details open>
+<summary><b>Explore Project Documentation</b></summary>
 
----
+1. [🌍 Project Overview](#-project-overview)
+2. [🎯 Project Objectives](#-project-objectives)
+3. [✨ Key Features](#-key-features)
+4. [📊 Dataset Description](#-dataset-description)
+5. [⚙️ Data Processing](#️-data-processing)
+6. [🔄 Project Architecture](#-project-architecture)
+7. [📈 Exploratory Data Analysis](#-exploratory-data-analysis)
+8. [🌎 Visualization Gallery](#-visualization-gallery)
+9. [🏆 Analytical Areas](#-analytical-areas)
+10. [🛠️ Technology Stack](#️-technology-stack)
+11. [📂 Repository Structure](#-repository-structure)
+12. [🚀 Installation Guide](#-installation-guide)
+13. [▶️ Execution Guide](#️-execution-guide)
+14. [📋 Results and Findings](#-results-and-findings)
+15. [⚠️ Limitations](#️-limitations)
+16. [🔮 Future Enhancements](#-future-enhancements)
+17. [🎓 Learning Outcomes](#-learning-outcomes)
+18. [👨‍💻 Developer Profile](#-developer-profile)
+19. [📊 GitHub Statistics](#-github-statistics)
+20. [🤝 Contributions](#-contributions)
+21. [📜 License](#-license)
 
-## 📖 Project Overview
-
-The **Global CO₂ Emissions Analysis** project explores carbon dioxide emission patterns across countries, geographic regions, and years using Python-based data analysis and visualization techniques.
-
-The project applies data manipulation and visualization libraries, including **Pandas, Matplotlib, and Seaborn**, to transform a country-level emissions dataset into meaningful visual representations.
-
-**It focuses on identifying historical emission trends, comparing regional contributions, examining country-level emission patterns, and highlighting the countries with the highest cumulative emissions in the available dataset.**
-
-**The analysis uses multiple visualization techniques, including line charts, bar charts, and heatmaps, to make environmental data easier to explore and interpret.**
-
-### 🌱 Why This Project Matters
-
-**Understanding CO₂ emission patterns is important for environmental monitoring, climate research, and sustainable development.**
-
-**By organizing and visualizing historical emissions data, this project demonstrates how data analysis can support a clearer understanding of global environmental trends.**
+</details>
 
 ---
 
-## 🎯 Project Objectives
+# 🌍 Project Overview
 
-**The main objectives of this project are:**
+**Global CO₂ Emissions Analysis** is an environmental data analysis and visualization project developed using Python.
 
-- 🌍 Analyze global CO₂ emissions across different years.
-- 📊 Compare cumulative emissions across geographic regions.
-- 📈 Examine historical emission trends.
-- 🌐 Study emission patterns across countries and continents.
-- 🏆 Identify the top 20 countries by cumulative CO₂ emissions.
-- 🔎 Identify the top five emitting countries within each region.
-- 🔥 Visualize country-level emissions using heatmaps.
-- 💡 Present complex environmental information through understandable visualizations.
+The project explores carbon dioxide emission patterns across countries, geographic regions, and different years. It applies data preprocessing, exploratory data analysis, aggregation techniques, and visualization methods to transform raw environmental data into meaningful graphical insights.
+
+Using Pandas, Matplotlib, and Seaborn, the project investigates historical emission patterns, regional comparisons, country-level emission rankings, and emission distributions.
+
+### 🌱 Why This Project?
+
+Carbon dioxide emissions are an important indicator in environmental research and climate studies.
+
+Understanding their distribution and historical patterns can help researchers explore:
+
+- Global carbon emission trends.
+- Regional differences in emissions.
+- Country-level emission contributions.
+- Changes in emissions across years.
+- Geographic patterns in environmental data.
+
+### 📌 Project Information
+
+| Category | Details |
+|---|---|
+| Project Name | Global CO₂ Emissions Analysis |
+| Domain | Environmental Data Analytics |
+| Programming Language | Python |
+| Analysis Type | Exploratory Data Analysis |
+| Dataset Format | CSV |
+| Main Notebook | `co2_emission.ipynb` |
+| Main Dataset | `CO2_emission.csv` |
+| Visualization | Matplotlib and Seaborn |
+| Repository | GitHub |
 
 ---
 
-## 📊 Dataset Information
+# 🎯 Project Objectives
 
-**The project uses a country-level CO₂ emissions dataset containing information for approximately** **215 countries and territories**.
+The main objectives of this project are:
 
-### Dataset Features
+| No. | Objective | Description |
+|---|---|---|
+| 01 | Global Emission Trends | Analyze CO₂ emissions across different years. |
+| 02 | Regional Comparison | Compare cumulative emissions across geographic regions. |
+| 03 | Growth Analysis | Examine historical emission patterns. |
+| 04 | Country-Level Analysis | Explore emissions across individual countries. |
+| 05 | Top 20 Countries | Identify countries with the highest cumulative emissions. |
+| 06 | Regional Rankings | Identify the top five emitting countries within each region. |
+| 07 | Heatmap Analysis | Visualize emission patterns across countries and years. |
+| 08 | Environmental Insights | Present emission data through understandable visualizations. |
+
+---
+
+# ✨ Key Features
+
+<table>
+<tr>
+<td width="50%">
+
+### 📊 Data Analysis
+- Exploratory Data Analysis
+- Dataset inspection
+- Data transformation
+- Missing-value handling
+- Grouping and aggregation
+
+</td>
+<td width="50%">
+
+### 🌍 Global Analysis
+- Global emission trends
+- Historical comparisons
+- Regional emission patterns
+- Country-level comparisons
+- Emission rankings
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📈 Visualization
+- Line charts
+- Bar charts
+- Heatmaps
+- Regional comparisons
+- Country rankings
+
+</td>
+<td width="50%">
+
+### 🔬 Analytical Techniques
+- Data reshaping
+- Statistical summaries
+- Year-wise aggregation
+- Regional grouping
+- Country-level ranking
+
+</td>
+</tr>
+</table>
+
+### ⭐ Project Highlights
+
+- Approximately 215 countries and territories in the documented dataset.
+- Six major visualization categories.
+- Country-level and region-level analysis.
+- Historical CO₂ emission exploration.
+- Python-based data processing.
+- Reproducible Jupyter Notebook workflow.
+
+---
+
+# 📊 Dataset Description
+
+The project uses a country-level CO₂ emissions dataset containing approximately 215 countries and territories.
+
+### Dataset File
+
+`CO2_emission.csv`
+
+### Dataset Attributes
 
 | Feature | Description |
 |---|---|
-| Country Name | Name of the country or territory |
-| country_code | Country identification code |
-| Region | Geographic region |
-| Indicator Name | CO₂ emission indicator |
+| `Country Name` | Name of the country or territory |
+| `country_code` | Country identification code |
+| `Region` | Geographic region |
+| `Indicator Name` | CO₂ emission indicator |
 | Year Columns | Annual emission values |
 
-### Dataset Format
+### Original Dataset Format
 
-**The original dataset is structured in a wide format, where individual years are represented as separate columns.**
-
-**The analysis transforms this structure into a long-format dataset to make grouping, aggregation, and visualization easier.**
-
-**Dataset File:** `CO2_emission.csv`
-
----
-
-## 🛠️ Technologies and Tools
-
-**The project uses the following technologies:**
-
-| Technology | Purpose |
-|---|---|
-| Python | Core programming language |
-| Pandas | Data manipulation and processing |
-| Matplotlib | Data visualization |
-| Seaborn | Statistical visualization |
-| Jupyter Notebook | Interactive analysis environment |
-| CSV | Dataset storage format |
-
----
-
-## ⚙️ Data Preparation and Processing
-
-**Data preparation is an important part of this project because the original dataset contains annual emissions in separate columns.**
-
-**The project uses Pandas to restructure the data into a format suitable for analysis.**
-
-### Data Processing Workflow
-
-1. Import the required Python libraries.
-2. Load the CO₂ emissions dataset.
-3. Inspect the dataset using `info()`, `describe()`, and `columns`.
-4. Identify country, region, and yearly emission columns.
-5. Transform the dataset using Pandas `melt()`.
-6. Convert year values into numeric format.
-7. Handle invalid and missing year values.
-8. Convert the `Year` column into integer format.
-9. Group and aggregate emissions for further analysis.
-
-### Original Dataset Structure
+The original dataset uses a wide structure in which each year is represented by a separate column.
 
 | Country Name | Region | 1990 | 1991 | 1992 |
 |---|---|---|---|---|
 | Pakistan | Asia | ... | ... | ... |
 | Country B | Region B | ... | ... | ... |
 
-### Transformed Dataset Structure
+### Transformed Dataset Format
+
+The project transforms the dataset into long format.
 
 | Country Name | Region | Year | CO₂ Emissions |
 |---|---|---|---|
@@ -171,90 +228,288 @@ The project applies data manipulation and visualization libraries, including **P
 | Pakistan | Asia | 1991 | ... |
 | Pakistan | Asia | 1992 | ... |
 
-**This transformation makes it easier to analyze emission values across countries and years.**
+This structure makes it easier to perform year-wise grouping, regional aggregation, country comparisons, and visualizations.
 
 ---
 
-## 📈 Exploratory Data Analysis
+# ⚙️ Data Processing
 
-**The project performs several analytical operations to explore global CO₂ emission patterns.**
+Data preprocessing prepares the original dataset for meaningful analysis.
 
-### Main Analytical Areas
+### Data Processing Steps
 
-| Analysis | Purpose |
+1. Import the required Python libraries.
+2. Load the CO₂ emissions dataset.
+3. Inspect dataset dimensions and column names.
+4. Identify country and region information.
+5. Identify annual emission columns.
+6. Transform the dataset using Pandas `melt()`.
+7. Convert year values into numeric format.
+8. Handle invalid year values.
+9. Convert the year column into integer format.
+10. Perform grouping and aggregation.
+
+### Data Transformation Example
+
+```python
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+# Load dataset
+df = pd.read_csv("CO2_emission.csv")
+
+# Inspect dataset
+print("Dataset Shape:", df.shape)
+print(df.head())
+print(df.info())
+
+# Identify yearly columns
+year_columns = [
+    col for col in df.columns
+    if str(col).isdigit()
+]
+
+# Transform dataset from wide to long format
+df_long = df.melt(
+    id_vars=[
+        "Country Name",
+        "country_code",
+        "Region",
+        "Indicator Name"
+    ],
+    value_vars=year_columns,
+    var_name="Year",
+    value_name="CO2 Emissions"
+)
+
+# Convert Year into numeric format
+df_long["Year"] = pd.to_numeric(
+    df_long["Year"],
+    errors="coerce"
+)
+
+# Remove invalid year values
+df_long = df_long.dropna(
+    subset=["Year"]
+)
+
+# Convert Year into integer
+df_long["Year"] = df_long["Year"].astype(int)
+
+# Display processed dataset
+print("\nProcessed Dataset:")
+print(df_long.head())
+
+print("\nProcessed Shape:", df_long.shape)
+```
+
+---
+
+# 🔄 Project Architecture
+
+The following workflow represents the overall project pipeline.
+
+```mermaid
+flowchart TD
+    A["CO2 Emissions CSV Dataset"] --> B["Python Environment"]
+    B --> C["Pandas Data Loading"]
+    C --> D["Dataset Inspection"]
+    D --> E["Data Cleaning"]
+    E --> F["Wide to Long Transformation"]
+    F --> G["Year and Emission Processing"]
+    G --> H["Exploratory Data Analysis"]
+    H --> I["Global Trend Analysis"]
+    H --> J["Regional Analysis"]
+    H --> K["Country Ranking"]
+    H --> L["Heatmap Analysis"]
+    I --> M["Data Visualization"]
+    J --> M
+    K --> M
+    L --> M
+    M --> N["Environmental Insights"]
+```
+
+### Analysis Architecture
+
+```mermaid
+flowchart LR
+    A["Raw Dataset"] --> B["Preprocessing"]
+    B --> C["Structured Dataset"]
+    C --> D["Aggregation"]
+    D --> E["Statistical Exploration"]
+    E --> F["Visualization"]
+    F --> G["Interpretation"]
+```
+
+---
+
+# 📈 Exploratory Data Analysis
+
+Exploratory Data Analysis is used to understand the structure and distribution of the emissions dataset.
+
+### Main EDA Operations
+
+| Operation | Purpose |
 |---|---|
-| Yearly Emission Analysis | Examine total emissions over time |
-| Regional Comparison | Compare emissions across regions |
-| Continental Growth Analysis | Explore emission trends by region |
-| Country Ranking | Identify countries with the highest cumulative emissions |
-| Regional Country Ranking | Compare the top five countries in each region |
-| Heatmap Analysis | Examine country-level emission patterns across years |
+| `head()` | Display initial observations |
+| `tail()` | Display final observations |
+| `shape` | Examine dataset dimensions |
+| `info()` | Inspect data types and non-null values |
+| `describe()` | Generate descriptive statistics |
+| `isnull().sum()` | Identify missing values |
+| `columns` | Explore available features |
+| `groupby()` | Aggregate emission values |
+| `sort_values()` | Rank countries and regions |
+| `pivot_table()` | Restructure data for heatmaps |
 
 ---
 
-## 🌎 Visualizations and Analysis
+# 🌎 Visualization Gallery
 
-**The project includes six major visualization categories.**
+The project contains six major visualization categories.
 
 ### 1. 📈 Total CO₂ Emissions by Year
 
-**A line chart is used to examine total CO₂ emissions across countries for each year.**
+A line chart explores total CO₂ emissions across countries for each year.
 
-**Analytical Purpose:**
-- Explore historical emission patterns.
+**Analytical objectives:**
+- Understand historical emission patterns.
 - Identify periods of increasing or decreasing emissions.
-- Understand changes in cumulative global emissions.
+- Compare annual global totals.
 
 ### 2. 📊 Total CO₂ Emissions by Region
 
-**A bar chart compares cumulative CO₂ emissions across geographic regions.**
+A bar chart compares cumulative CO₂ emissions across geographic regions.
 
-**Analytical Purpose:**
-- Compare regional emission contributions.
-- Identify regions with relatively higher cumulative emissions.
-- Understand differences between geographic areas.
+**Analytical objectives:**
+- Compare regional contributions.
+- Identify regions with higher cumulative emissions.
+- Understand geographical differences.
 
 ### 3. 🌍 CO₂ Emission Growth by Region
 
-**A multi-line chart examines emission trends across regions over time.**
+A multi-line visualization compares regional emission trends across years.
 
-**Analytical Purpose:**
-- Compare regional emission trajectories.
-- Identify increasing or decreasing patterns.
-- Explore differences in historical emissions.
+**Analytical objectives:**
+- Examine regional emission trajectories.
+- Compare changes over time.
+- Explore geographical differences in emission patterns.
 
 ### 4. 🔥 CO₂ Emissions Heatmap
 
-**A heatmap represents emission values across countries and years.**
+A heatmap displays emission values across countries and years.
 
-**Analytical Purpose:**
-- Compare emission patterns across countries.
+**Analytical objectives:**
+- Explore country-level emission patterns.
 - Identify relatively high and low emission values.
-- Explore changes in emissions over time.
+- Compare historical emission distributions.
 
 ### 5. 🏆 Top 20 Countries by CO₂ Emissions
 
-**A horizontal bar chart identifies the 20 countries with the highest cumulative CO₂ emissions in the analyzed dataset.**
+A horizontal bar chart ranks the 20 countries with the highest cumulative emissions in the analyzed dataset.
 
-**Analytical Purpose:**
-- Rank countries by cumulative emissions.
-- Compare emission totals across countries.
-- Highlight major contributors within the dataset.
+**Analytical objectives:**
+- Identify major contributors.
+- Compare country-level emission totals.
+- Explore cumulative emission differences.
 
-### 6. 🌐 Top Five CO₂ Emitting Countries in Each Region
+### 6. 🌐 Top Five Countries in Each Region
 
-**This analysis groups countries by region and identifies the five countries with the highest cumulative emissions within each group.**
+This analysis identifies the five countries with the highest cumulative emissions within each geographic region.
 
-**Analytical Purpose:**
-- Compare countries within their respective regions.
+**Analytical objectives:**
+- Compare countries within their regions.
+- Identify leading regional contributors.
 - Explore regional emission distributions.
-- Identify leading contributors in each geographic area.
+
+### Visualization Workflow
+
+```mermaid
+flowchart TD
+    A["Processed Emission Data"] --> B["Group and Aggregate"]
+    B --> C["Year-wise Analysis"]
+    B --> D["Region-wise Analysis"]
+    B --> E["Country-wise Analysis"]
+    B --> F["Country-Year Matrix"]
+    C --> G["Line Chart"]
+    D --> H["Bar Chart"]
+    E --> I["Top 20 Ranking"]
+    E --> J["Regional Top Five"]
+    F --> K["Heatmap"]
+    G --> L["Visual Interpretation"]
+    H --> L
+    I --> L
+    J --> L
+    K --> L
+```
+
+### Visualization Technologies
+
+<p align="center">
+<img src="https://img.shields.io/badge/Matplotlib-Data%20Visualization-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Seaborn-Statistical%20Visualization-4C72B0?style=for-the-badge"/>
+</p>
 
 ---
 
-## 📂 Repository Structure
+# 🏆 Analytical Areas
 
-**The repository currently contains the following main files:**
+| Analysis | Method | Expected Output |
+|---|---|---|
+| Global Emissions | Grouping by year | Line chart |
+| Regional Emissions | Grouping by region | Bar chart |
+| Regional Growth | Region and year aggregation | Multi-line chart |
+| Country Rankings | Country-wise aggregation | Top 20 chart |
+| Regional Rankings | Region-wise country ranking | Regional comparison |
+| Emission Distribution | Country-year pivot table | Heatmap |
+
+**Important:** The project documents these analytical areas. Exact numerical findings and rankings should be taken from the executed notebook outputs rather than assumed from the README.
+
+---
+
+# 🛠️ Technology Stack
+
+### Programming Language
+
+<p>
+<img src="https://skillicons.dev/icons?i=python" height="55"/>
+</p>
+
+### Libraries and Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,jupyter,vscode,git,github" />
+</p>
+
+| Technology | Application |
+|---|---|
+| Python | Main programming language |
+| Pandas | Data manipulation and processing |
+| NumPy | Numerical computing |
+| Matplotlib | Visualization |
+| Seaborn | Statistical visualization |
+| Jupyter Notebook | Interactive analysis |
+| Git | Version control |
+| GitHub | Project hosting |
+
+### Technology Badges
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+</p>
+
+---
+
+# 📂 Repository Structure
 
 ```text
 Global-CO2-Emissions-Analysis/
@@ -270,169 +525,294 @@ Global-CO2-Emissions-Analysis/
 
 | File | Description |
 |---|---|
-| `CO2_emission.csv` | CO₂ emissions dataset |
-| `co2_emission.ipynb` | Main Python analysis and visualization notebook |
-| `README.md` | Project documentation |
+| `CO2_emission.csv` | Original CO₂ emissions dataset |
+| `co2_emission.ipynb` | Main Python analysis notebook |
+| `README.md` | Complete project documentation |
 
 ---
 
-## 🚀 Installation and Setup
+# 🚀 Installation Guide
 
-**Follow these steps to run the project locally.**
+Follow these steps to install and execute the project locally.
 
-### 1. Clone the Repository
+### Step 1: Clone Repository
 
 ```bash
 git clone https://github.com/shahidazam2020-oss/Global-CO2-Emissions-Analysis.git
 ```
 
-### 2. Navigate to the Project Directory
+### Step 2: Navigate to Project
 
 ```bash
 cd Global-CO2-Emissions-Analysis
 ```
 
-### 3. Install Required Libraries
+### Step 3: Create Virtual Environment
 
 ```bash
-pip install pandas matplotlib seaborn jupyter
+python -m venv venv
 ```
 
-### 4. Launch Jupyter Notebook
+### Step 4: Activate Environment
+
+**Windows:**
+
+```bash
+venv\Scripts\activate
+```
+
+**Linux / macOS:**
+
+```bash
+source venv/bin/activate
+```
+
+### Step 5: Install Dependencies
+
+```bash
+pip install pandas numpy matplotlib seaborn jupyter
+```
+
+### Step 6: Launch Jupyter Notebook
 
 ```bash
 jupyter notebook
 ```
 
-### 5. Open the Notebook
+---
 
-Open:
+# ▶️ Execution Guide
 
-```text
-co2_emission.ipynb
-```
+After installation:
 
-**Run the notebook cells to execute the analysis and generate the visualizations.**
+1. Open the cloned project directory.
+2. Launch Jupyter Notebook.
+3. Open `co2_emission.ipynb`.
+4. Ensure `CO2_emission.csv` is available in the project directory.
+5. Execute notebook cells sequentially.
+6. Review the generated visualizations and analytical outputs.
+
+### Direct Notebook Access
+
+[📓 Open CO₂ Emissions Analysis Notebook](https://github.com/shahidazam2020-oss/Global-CO2-Emissions-Analysis/blob/master/co2_emission.ipynb)
+
+[📊 View Dataset](https://github.com/shahidazam2020-oss/Global-CO2-Emissions-Analysis/blob/master/CO2_emission.csv)
 
 ---
 
-## 🔍 Key Insights and Research Value
+# 📋 Results and Findings
 
-**This project demonstrates how Python-based exploratory data analysis can be applied to environmental datasets.**
+The project provides a structured exploration of global carbon emissions through descriptive analysis and visualizations.
 
-**Its analytical contributions include:**
+### Documented Outputs
 
-- Organizing country-level emissions data into a structured format.
-- Exploring historical CO₂ emission trends.
-- Comparing cumulative emissions across geographic regions.
-- Identifying countries with high cumulative emissions.
-- Examining regional differences through visual analysis.
-- Presenting environmental data in accessible graphical formats.
+| Output | Purpose |
+|---|---|
+| Global Yearly Trends | Explore emission changes over time |
+| Regional Comparison | Compare cumulative regional emissions |
+| Regional Growth | Examine geographical emission trends |
+| Country Rankings | Identify top 20 countries |
+| Regional Rankings | Identify five leading countries per region |
+| Heatmap | Visualize country-year emission patterns |
 
-**Important:** The actual numerical findings and country rankings should be interpreted from the dataset and notebook outputs. This README does not assume specific emission values or analytical conclusions that have not been independently verified.
+### Research Value
 
----
+The project demonstrates how data analytics can be used to:
 
-## ⚠️ Limitations
-
-**Some limitations should be considered when interpreting the project:**
-
-- The analysis depends on the coverage and quality of the available dataset.
-- Missing or invalid observations may affect certain comparisons.
-- Cumulative emissions over multiple years are not the same as annual emissions.
-- Regional comparisons depend on the geographic classifications provided in the dataset.
-- The visualizations describe historical patterns and do not independently establish causal relationships.
-- The project does not currently implement predictive climate or emissions forecasting models.
+- Organize environmental datasets.
+- Explore historical emission patterns.
+- Compare geographic emission contributions.
+- Identify country-level differences.
+- Communicate environmental information visually.
 
 ---
 
-## 🔄 Future Improvements
+# ⚠️ Limitations
 
-**Potential improvements include:**
-
-- [ ] Add an interactive dashboard using Plotly or Streamlit.
-- [ ] Include additional environmental indicators.
-- [ ] Add year-specific country rankings.
-- [ ] Develop interactive country-level comparisons.
-- [ ] Include per-capita CO₂ emissions analysis.
-- [ ] Add regional and country-level filtering.
-- [ ] Improve missing-value handling and data validation.
-- [ ] Include downloadable visualization reports.
-- [ ] Explore time-series forecasting as a separate research extension.
-- [ ] Add exported charts and screenshots to a dedicated `results/` directory.
+- Analysis depends on the completeness and quality of the original dataset.
+- Missing observations can affect regional and country-level comparisons.
+- Cumulative emissions should not be confused with annual emissions.
+- Regional results depend on the geographic classifications in the dataset.
+- Descriptive analysis does not establish causal relationships.
+- Predictive emissions forecasting is not currently part of the documented project.
 
 ---
 
-## 👨‍💻 About the Developer
+# 🔮 Future Enhancements
 
-### Shahid Azam
+Potential improvements include:
 
-**Computer Science | Artificial Intelligence | Python Development | Research**
+- 🌐 Interactive dashboards using Streamlit.
+- 🗺️ Geographic visualizations using country maps.
+- 📊 Interactive charts using Plotly.
+- 📉 Per-capita emissions comparisons.
+- 🤖 Time-series forecasting models.
+- 🔬 Statistical correlation analysis.
+- 🌍 Country-level filtering and comparisons.
+- 📁 Exportable analytical reports.
+- 📈 Additional environmental indicators.
+- 🖼️ Dedicated visualization gallery with saved chart images.
 
-I am a Computer Science professional with an academic background in Artificial Intelligence and an interest in machine learning, Python development, data-driven research, and practical computing projects.
+---
+
+# 🎓 Learning Outcomes
+
+This project demonstrates practical experience in:
+
+- Python programming.
+- Data preprocessing and cleaning.
+- Pandas DataFrame operations.
+- Wide-to-long data transformation.
+- Exploratory Data Analysis.
+- Statistical summaries.
+- Grouping and aggregation.
+- Environmental data analysis.
+- Data visualization.
+- Country-level and regional comparisons.
+- Interpreting graphical results.
+
+---
+
+# 👨‍💻 Developer Profile
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/DEVELOPED%20BY-SHAHID%20AZAM-0A66C2?style=for-the-badge"/>
+
+# Shahid Azam
+
+### Computer Science | Artificial Intelligence | Python Development | Research
+
+<p>
+<img src="https://img.shields.io/badge/MS%20Computer%20Science-AI%20Specialization-blue?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Python-Developer-yellow?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Research-Interested-purple?style=for-the-badge"/>
+</p>
+
+</div>
+
+I have an academic background in Computer Science with a specialization in Artificial Intelligence. My interests include Python development, machine learning, deep learning, data-driven research, and practical AI applications.
 
 This project reflects my interest in applying programming and analytical techniques to real-world environmental datasets.
 
 ### 🔬 Research Interests
 
-`Artificial Intelligence`  · `Machine Learning`  · `Deep Learning` · `Healthcare AI` · `Predictive Modeling` · `Explainable AI`  · `Natural Language Processing` · `Large Language Models`
+`Artificial Intelligence` · `Machine Learning` · `Deep Learning` · `Healthcare AI` · `Predictive Modeling` · `Explainable AI` · `Natural Language Processing` · `Large Language Models`
 
 ---
 
-## 🌐 Connect With Me
+# 🌐 Connect With Me
 
-<p align="center">
-  <a href="https://github.com/shahidazam2020-oss">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/shahid-azam-mughal-787b58235">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://www.researchgate.net/profile/Shahid-Azam-5">
-    <img src="https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=for-the-badge&logo=researchgate" />
-  </a>
-  <a href="https://orcid.org/0009-0001-6825-8863">
-    <img src="https://img.shields.io/badge/ORCID-Profile-green?style=for-the-badge&logo=orcid" />
-  </a>
-</p>
+<div align="center">
+
+<a href="https://github.com/shahidazam2020-oss">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/shahid-azam-mughal-787b58235">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://www.researchgate.net/profile/Shahid-Azam-5">
+<img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white"/>
+</a>
+
+<a href="https://orcid.org/0009-0001-6825-8863">
+<img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"/>
+</a>
+
+<a href="https://t.me/shahiduoch">
+<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
+</a>
+
+<a href="https://www.snapchat.com/add/shahid-uoch20">
+<img src="https://img.shields.io/badge/Snapchat-FFFC00?style=for-the-badge&logo=snapchat&logoColor=black"/>
+</a>
+
+</div>
 
 ---
 
-## 🤝 Contributions
+# 📊 GitHub Statistics
 
-**Suggestions, improvements, and contributions are welcome.**
+<div align="center">
 
-If you would like to contribute:
+### GitHub Profile Summary
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=shahidazam2020-oss&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahidazam2020-oss&layout=compact&theme=tokyonight&hide_border=true"/>
+
+### Contribution Streak
+
+<img src="https://streak-stats.demolab.com?user=shahidazam2020-oss&theme=tokyonight&hide_border=true" width="90%"/>
+
+### GitHub Contribution Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shahidazam2020-oss&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+
+### GitHub Trophies
+
+<img src="https://github-profile-trophy.vercel.app/?username=shahidazam2020-oss&theme=tokyonight&no-frame=true&row=1&column=6" width="100%"/>
+
+</div>
+
+---
+
+# 🤝 Contributions
+
+Contributions, suggestions, and improvements are welcome.
+
+To contribute:
 
 1. Fork this repository.
-2. Create a new feature branch.
-3. Make your changes.
-4. Submit a pull request.
+2. Create a new branch.
+3. Implement your changes.
+4. Commit your improvements.
+5. Submit a pull request.
 
-**You can also report issues or suggest improvements through the repository's Issues section.**
+You can also report issues and suggest additional analytical features.
 
 ---
 
-## 📜 License
+# 📜 License
 
-**No license is currently specified for this repository.**
+No license is currently specified in this repository.
 
-**Please contact the repository owner before reusing, redistributing, or modifying the project.**
+Please contact the repository owner before redistributing or reusing the project beyond the permissions provided by GitHub.
+
+---
+
+# ⭐ Support This Project
+
+If you find this project useful, consider supporting it:
+
+<p align="center">
+<a href="https://github.com/shahidazam2020-oss/Global-CO2-Emissions-Analysis">
+<img src="https://img.shields.io/badge/⭐_STAR_THIS_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://github.com/shahidazam2020-oss/Global-CO2-Emissions-Analysis/fork">
+<img src="https://img.shields.io/badge/🍴_FORK_PROJECT-238636?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+- ⭐ Star the repository.
+- 🍴 Fork the project.
+- 💬 Share feedback.
+- 🤝 Contribute improvements.
 
 ---
 
 <div align="center">
 
-### ⭐ Support This Project
+## 🌱 Data for a Better Understanding of Our Planet
 
-**If you find this project useful or informative:**
+**Exploring Global Emissions Through Data, Python, and Visualization.**
 
-**Give it a Star ⭐ | Fork the Repository 🍴 | Share Your Feedback 💬**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,35:059669,70:10B981,100:34D399&height=130&section=footer" width="100%"/>
 
----
+**Made with ❤️ by Shahid Azam**
 
-**Built with Python, Pandas, Matplotlib, and Seaborn.**
-
-*Exploring environmental data, one visualization at a time.*
+<a href="#-global-co-emissions-analysis">⬆ Back to Top</a>
 
 </div>
